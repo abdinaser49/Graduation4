@@ -1,0 +1,9 @@
+{
+  "buildCommand": "cd somali && npm install && npm run build",
+  "outputDirectory": "somali/.next",
+  "installCommand": "cd somali && npm install",
+  "framework": "nextjs",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/$1" }
+  ]
+}
